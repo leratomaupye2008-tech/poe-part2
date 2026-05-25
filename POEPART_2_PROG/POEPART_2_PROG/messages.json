@@ -1,0 +1,199 @@
+[
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "timestamp": "2026-05-25T21:09:23.650067"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 2,
+        "timestamp": "2026-05-25T21:09:23.663662"
+    },
+    {
+        "messageStatus": "Stored",
+        "numMessagesSent": 0,
+        "timestamp": "2026-05-25T21:09:23.674502"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "9264246701",
+        "messageHash": "92:1:HITONIGHT",
+        "messageContent": "Hi Mike, can you join us for dinner tonight?",
+        "timestamp": "2026-05-25T21:09:23.714036"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "2738447085",
+        "messageHash": "27:0:TESTMESSAGE",
+        "messageContent": "Test message",
+        "timestamp": "2026-05-25T21:09:23.736692"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "2051963886",
+        "messageHash": "20:1:HITONIGHT",
+        "messageContent": "Hi Mike, can you join us for dinner tonight?",
+        "timestamp": "2026-05-25T21:09:23.749651"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "timestamp": "2026-05-25T21:09:23.756391"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "timestamp": "2026-05-25T21:12:14.762192"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 2,
+        "timestamp": "2026-05-25T21:12:14.772167"
+    },
+    {
+        "messageStatus": "Stored",
+        "numMessagesSent": 0,
+        "timestamp": "2026-05-25T21:12:14.780715"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "0187992286",
+        "messageHash": "01:1:HITONIGHT",
+        "messageContent": "Hi Mike, can you join us for dinner tonight?",
+        "timestamp": "2026-05-25T21:12:14.825041"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "4763337950",
+        "messageHash": "47:0:TESTMESSAGE",
+        "messageContent": "Test message",
+        "timestamp": "2026-05-25T21:12:14.852981"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "5521455911",
+        "messageHash": "55:1:HITONIGHT",
+        "messageContent": "Hi Mike, can you join us for dinner tonight?",
+        "timestamp": "2026-05-25T21:12:14.870639"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "timestamp": "2026-05-25T21:12:14.879015"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27677183135",
+        "messageID": "0945859902",
+        "messageHash": "09:1:IYOU",
+        "messageContent": "i love you",
+        "timestamp": "2026-05-25T21:57:17.700645"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "timestamp": "2026-05-25T21:58:14.087531"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 2,
+        "timestamp": "2026-05-25T21:58:14.093548"
+    },
+    {
+        "messageStatus": "Stored",
+        "numMessagesSent": 0,
+        "timestamp": "2026-05-25T21:58:14.113775"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "7861604166",
+        "messageHash": "78:1:HITONIGHT",
+        "messageContent": "Hi Mike, can you join us for dinner tonight?",
+        "timestamp": "2026-05-25T21:58:14.175778"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "5505724635",
+        "messageHash": "55:0:TESTMESSAGE",
+        "messageContent": "Test message",
+        "timestamp": "2026-05-25T21:58:14.219953"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "4719802914",
+        "messageHash": "47:1:HITONIGHT",
+        "messageContent": "Hi Mike, can you join us for dinner tonight?",
+        "timestamp": "2026-05-25T21:58:14.256012"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "timestamp": "2026-05-25T21:58:14.269042"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "timestamp": "2026-05-25T21:59:13.308811"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 2,
+        "timestamp": "2026-05-25T21:59:13.320335"
+    },
+    {
+        "messageStatus": "Stored",
+        "numMessagesSent": 0,
+        "timestamp": "2026-05-25T21:59:13.341422"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "6062778096",
+        "messageHash": "60:1:HITONIGHT",
+        "messageContent": "Hi Mike, can you join us for dinner tonight?",
+        "timestamp": "2026-05-25T21:59:13.414217"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "0893874040",
+        "messageHash": "08:0:TESTMESSAGE",
+        "messageContent": "Test message",
+        "timestamp": "2026-05-25T21:59:13.486451"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "recipient": "+27718693002",
+        "messageID": "2651488274",
+        "messageHash": "26:1:HITONIGHT",
+        "messageContent": "Hi Mike, can you join us for dinner tonight?",
+        "timestamp": "2026-05-25T21:59:13.532754"
+    },
+    {
+        "messageStatus": "Sent",
+        "numMessagesSent": 1,
+        "timestamp": "2026-05-25T21:59:13.563947"
+    }
+]

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.mycompany.poepart_1_prog.UserTest" time="0.203" tests="20" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG/target/test-classes:/Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG/target/classes:/Users/vutivivukeya/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.0/junit-jupiter-5.10.0.jar:/Users/vutivivukeya/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/Users/vutivivukeya/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/vutivivukeya/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/Users/vutivivukeya/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/vutivivukeya/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/Users/vutivivukeya/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/Users/vutivivukeya/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:/Users/vutivivukeya/.m2/repository/org/json/json/20231013/json-20231013.jar:"/>
+    <property name="java.vm.vendor" value="Azul Systems, Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="http://www.azul.com/"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="user.country" value="ZA"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="/Applications/Apache NetBeans.app/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG/target/surefire/surefirebooter-20260525211212749_3.jar /Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG/target/surefire 2026-05-25T21-12-11_574-jvmRun1 surefire-20260525211212749_1tmp surefire_0-20260525211212749_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG/target/test-classes:/Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG/target/classes:/Users/vutivivukeya/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.0/junit-jupiter-5.10.0.jar:/Users/vutivivukeya/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/Users/vutivivukeya/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/vutivivukeya/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/Users/vutivivukeya/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/vutivivukeya/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/Users/vutivivukeya/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/Users/vutivivukeya/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:/Users/vutivivukeya/.m2/repository/org/json/json/20231013/json-20231013.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/vutivivukeya"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="/Applications/Apache NetBeans.app/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG/target/surefire/surefirebooter-20260525211212749_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="24.0.1+9"/>
+    <property name="user.name" value="vutivivukeya"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.5"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Zulu24.30+11-CA"/>
+    <property name="maven.ext.class.path" value="/Applications/Apache NetBeans.app/Contents/Resources/netbeans/java/maven-nblib/netbeans-eventspy.jar:/Applications/Apache NetBeans.app/Contents/Resources/netbeans/java/maven-nblib/netbeans-eventspy.jar"/>
+    <property name="localRepository" value="/Users/vutivivukeya/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="http://www.azul.com/support/"/>
+    <property name="java.io.tmpdir" value="/var/folders/zv/p0f3x5p53r18qtnm1zn7twpc0000gn/T/"/>
+    <property name="java.version" value="24.0.1"/>
+    <property name="user.dir" value="/Users/vutivivukeya/NetBeansProjects/POEPART_1_PROG"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/vutivivukeya/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Azul Systems, Inc."/>
+    <property name="java.vm.version" value="24.0.1+9"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="testCheckCellPhoneNumber_Null" classname="com.mycompany.poepart_1_prog.UserTest" time="0.078">
+    <system-out><![CDATA[Testing Null Cell Number
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckPasswordComplexity_TooShort" classname="com.mycompany.poepart_1_prog.UserTest" time="0.003">
+    <system-out><![CDATA[Testing Password too short
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginUser_NullCredentials" classname="com.mycompany.poepart_1_prog.UserTest" time="0.003">
+    <system-out><![CDATA[Testing Login with Null Credentials
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckPasswordComplexity_Null" classname="com.mycompany.poepart_1_prog.UserTest" time="0.001">
+    <system-out><![CDATA[Testing Null Password
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckCellPhoneNumber_ContainsLetters" classname="com.mycompany.poepart_1_prog.UserTest" time="0.001">
+    <system-out><![CDATA[Testing Cell Number containing letters
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckPasswordComplexity_NoSpecial" classname="com.mycompany.poepart_1_prog.UserTest" time="0.002">
+    <system-out><![CDATA[Testing Password with no special character
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckCellPhoneNumber_Valid" classname="com.mycompany.poepart_1_prog.UserTest" time="0.003">
+    <system-out><![CDATA[Testing Valid Cell Phone Number
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckUsername_Valid" classname="com.mycompany.poepart_1_prog.UserTest" time="0.001">
+    <system-out><![CDATA[Testing Valid Username
+]]></system-out>
+  </testcase>
+  <testcase name="testRegisterUser_Messages" classname="com.mycompany.poepart_1_prog.UserTest" time="0.002">
+    <system-out><![CDATA[Testing Register User Messages
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckUsername_Null" classname="com.mycompany.poepart_1_prog.UserTest" time="0.003">
+    <system-out><![CDATA[Testing Null Username
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginUser_Successful" classname="com.mycompany.poepart_1_prog.UserTest" time="0.004">
+    <system-out><![CDATA[Testing Successful Login
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginUser_WrongUsername" classname="com.mycompany.poepart_1_prog.UserTest" time="0.003">
+    <system-out><![CDATA[Testing Login with Wrong Username
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckPasswordComplexity_NoNumber" classname="com.mycompany.poepart_1_prog.UserTest" time="0.004">
+    <system-out><![CDATA[Testing Password with no number
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckCellPhoneNumber_WrongLength" classname="com.mycompany.poepart_1_prog.UserTest" time="0.002">
+    <system-out><![CDATA[Testing Cell Number with wrong length
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckPasswordComplexity_Valid" classname="com.mycompany.poepart_1_prog.UserTest" time="0.002">
+    <system-out><![CDATA[Testing Valid Password
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckCellPhoneNumber_NoInternationalCode" classname="com.mycompany.poepart_1_prog.UserTest" time="0.002">
+    <system-out><![CDATA[Testing Cell Number without international code
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckUsername_NoUnderscore" classname="com.mycompany.poepart_1_prog.UserTest" time="0.001">
+    <system-out><![CDATA[Testing Username without underscore
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginUser_WrongPassword" classname="com.mycompany.poepart_1_prog.UserTest" time="0.001">
+    <system-out><![CDATA[Testing Login with Wrong Password
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckUsername_TooLong" classname="com.mycompany.poepart_1_prog.UserTest" time="0.001">
+    <system-out><![CDATA[Testing Username too long
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckPasswordComplexity_NoCapital" classname="com.mycompany.poepart_1_prog.UserTest" time="0.005">
+    <system-out><![CDATA[Testing Password with no capital letter
+]]></system-out>
+  </testcase>
+</testsuite>
